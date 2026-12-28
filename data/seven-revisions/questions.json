@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "Q001",
+  "kind": "never changed",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Education Loan, what is the processing fee?",
+  "value": "0.75%",
+  "source": "POL-8.5",
+  "other_versions": []
+ },
+ {
+  "id": "Q002",
+  "kind": "never changed",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Education Loan, up to how many lakh can a branch manager approve alone?",
+  "value": "32",
+  "source": "POL-8.8",
+  "other_versions": []
+ },
+ {
+  "id": "Q003",
+  "kind": "never changed",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Home Loan, what are the foreclosure charges?",
+  "value": "4%",
+  "source": "POL-2.6",
+  "other_versions": []
+ },
+ {
+  "id": "Q004",
+  "kind": "never changed",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Gold Loan, what does it cost a customer to close the loan early?",
+  "value": "2%",
+  "source": "POL-1.6",
+  "other_versions": []
+ },
+ {
+  "id": "Q005",
+  "kind": "never changed",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Two-Wheeler Loan, what is the FOIR cap?",
+  "value": "70%",
+  "source": "POL-4.2",
+  "other_versions": []
+ },
+ {
+  "id": "Q006",
+  "kind": "never changed",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Personal Loan, how much of the asset's worth can we lend against, at most?",
+  "value": "75%",
+  "source": "POL-5.1",
+  "other_versions": []
+ },
+ {
+  "id": "Q007",
+  "kind": "never changed",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Gold Loan, what is the maximum age at maturity?",
+  "value": "60",
+  "source": "POL-1.7",
+  "other_versions": []
+ },
+ {
+  "id": "Q008",
+  "kind": "never changed",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Personal Loan, how good does a borrower's credit history number have to be?",
+  "value": "750",
+  "source": "POL-5.3",
+  "other_versions": []
+ },
+ {
+  "id": "Q009",
+  "kind": "never changed",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Home Loan, what is the FOIR cap?",
+  "value": "70%",
+  "source": "POL-2.2",
+  "other_versions": []
+ },
+ {
+  "id": "Q010",
+  "kind": "never changed",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Personal Loan, what does it cost a customer to close the loan early?",
+  "value": "4%",
+  "source": "POL-5.6",
+  "other_versions": []
+ },
+ {
+  "id": "Q011",
+  "kind": "never changed",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Gold Loan, what is the maximum tenure in months?",
+  "value": "84",
+  "source": "POL-1.4",
+  "other_versions": []
+ },
+ {
+  "id": "Q012",
+  "kind": "never changed",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Tractor Loan, what share of a customer's salary may go towards EMIs?",
+  "value": "55%",
+  "source": "POL-6.2",
+  "other_versions": []
+ },
+ {
+  "id": "Q013",
+  "kind": "never changed",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Loan Against Property, what is the branch sanction limit in lakh?",
+  "value": "22",
+  "source": "POL-3.8",
+  "other_versions": []
+ },
+ {
+  "id": "Q014",
+  "kind": "never changed",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Two-Wheeler Loan, over how many months can the borrower spread repayment?",
+  "value": "36",
+  "source": "POL-4.4",
+  "other_versions": []
+ },
+ {
+  "id": "Q015",
+  "kind": "never changed",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Education Loan, what is the minimum bureau score?",
+  "value": "710",
+  "source": "POL-8.3",
+  "other_versions": []
+ },
+ {
+  "id": "Q016",
+  "kind": "never changed",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Gold Loan, how good does a borrower's credit history number have to be?",
+  "value": "670",
+  "source": "POL-1.3",
+  "other_versions": []
+ },
+ {
+  "id": "Q017",
+  "kind": "changed since",
+  "wording": "policy",
+  "as_of": "2026-02-17",
+  "question": "As of 2026-02-17, for a Tractor Loan, what is the maximum loan to value ratio?",
+  "value": "65%",
+  "source": "CIR-140",
+  "other_versions": [
+   "55%",
+   "70%",
+   "60%",
+   "90%",
+   "80%",
+   "75%",
+   "50%"
+  ]
+ },
+ {
+  "id": "Q018",
+  "kind": "changed since",
+  "wording": "plain",
+  "as_of": "2026-04-13",
+  "question": "As of 2026-04-13, for a MSME Term Loan, over how many months can the borrower spread repayment?",
+  "value": "36",
+  "source": "CIR-210",
+  "other_versions": [
+   "132",
+   "216",
+   "24",
+   "240",
+   "108",
+   "120",
+   "96"
+  ]
+ },
+ {
+  "id": "Q019",
+  "kind": "changed since",
+  "wording": "policy",
+  "as_of": "2026-03-26",
+  "question": "As of 2026-03-26, for a Education Loan, what are the foreclosure charges?",
+  "value": "4%",
+  "source": "CIR-126",
+  "other_versions": [
+   "5%",
+   "2.5%",
+   "2%",
+   "4.5%",
+   "0.5%",
+   "3.5%",
+   "1.5%"
+  ]
+ },
+ {
+  "id": "Q020",
+  "kind": "changed since",
+  "wording": "plain",
+  "as_of": "2026-02-18",
+  "question": "As of 2026-02-18, for a Loan Against Property, what share of a customer's salary may go towards EMIs?",
+  "value": "55%",
+  "source": "CIR-147",
+  "other_versions": [
+   "40%",
+   "70%",
+   "35%",
+   "60%",
+   "45%",
+   "65%",
+   "50%"
+  ]
+ },
+ {
+  "id": "Q021",
+  "kind": "changed since",
+  "wording": "policy",
+  "as_of": "2026-03-07",
+  "question": "As of 2026-03-07, for a Two-Wheeler Loan, what is the processing fee?",
+  "value": "2%",
+  "source": "CIR-112",
+  "other_versions": [
+   "2.75%",
+   "1.5%",
+   "2.5%",
+   "0.25%",
+   "1.75%",
+   "0.5%",
+   "0.75%"
+  ]
+ },
+ {
+  "id": "Q022",
+  "kind": "changed since",
+  "wording": "plain",
+  "as_of": "2026-03-31",
+  "question": "As of 2026-03-31, for a Personal Loan, over how many months can the borrower spread repayment?",
+  "value": "24",
+  "source": "CIR-224",
+  "other_versions": [
+   "156",
+   "108",
+   "240",
+   "180",
+   "228",
+   "96",
+   "60"
+  ]
+ },
+ {
+  "id": "Q023",
+  "kind": "changed since",
+  "wording": "policy",
+  "as_of": "2026-04-23",
+  "question": "As of 2026-04-23, for a MSME Term Loan, what is the FOIR cap?",
+  "value": "50%",
+  "source": "CIR-119",
+  "other_versions": [
+   "70%",
+   "65%",
+   "60%",
+   "40%",
+   "55%",
+   "35%",
+   "45%"
+  ]
+ },
+ {
+  "id": "Q024",
+  "kind": "changed since",
+  "wording": "plain",
+  "as_of": "2026-06-16",
+  "question": "As of 2026-06-16, for a MSME Term Loan, how old can the borrower be when the last instalment falls due?",
+  "value": "59",
+  "source": "CIR-056",
+  "other_versions": [
+   "69",
+   "70",
+   "65",
+   "66",
+   "61",
+   "72",
+   "74"
+  ]
+ },
+ {
+  "id": "Q025",
+  "kind": "changed since",
+  "wording": "policy",
+  "as_of": "2026-07-05",
+  "question": "As of 2026-07-05, for a Home Loan, what is the branch sanction limit in lakh?",
+  "value": "10",
+  "source": "CIR-238",
+  "other_versions": [
+   "40",
+   "26",
+   "12",
+   "38",
+   "18",
+   "32",
+   "6"
+  ]
+ },
+ {
+  "id": "Q026",
+  "kind": "changed since",
+  "wording": "plain",
+  "as_of": "2026-03-04",
+  "question": "As of 2026-03-04, for a Personal Loan, what do we charge upfront for handling the application?",
+  "value": "1.5%",
+  "source": "CIR-203",
+  "other_versions": [
+   "2.5%",
+   "2.25%",
+   "1.75%",
+   "0.5%",
+   "1%",
+   "1.25%",
+   "2.75%"
+  ]
+ },
+ {
+  "id": "Q027",
+  "kind": "changed since",
+  "wording": "policy",
+  "as_of": "2026-03-07",
+  "question": "As of 2026-03-07, for a Gold Loan, what is the maximum loan to value ratio?",
+  "value": "85%",
+  "source": "CIR-007",
+  "other_versions": [
+   "75%",
+   "65%",
+   "55%",
+   "80%",
+   "50%",
+   "90%",
+   "60%"
+  ]
+ },
+ {
+  "id": "Q028",
+  "kind": "changed since",
+  "wording": "plain",
+  "as_of": "2026-04-14",
+  "question": "As of 2026-04-14, for a Personal Loan, what share of a customer's salary may go towards EMIs?",
+  "value": "45%",
+  "source": "CIR-098",
+  "other_versions": [
+   "60%",
+   "55%",
+   "40%",
+   "65%",
+   "35%",
+   "50%",
+   "70%"
+  ]
+ },
+ {
+  "id": "Q029",
+  "kind": "changed since",
+  "wording": "policy",
+  "as_of": "2026-04-08",
+  "question": "As of 2026-04-08, for a Personal Loan, what is the maximum age at maturity?",
+  "value": "73",
+  "source": "CIR-161",
+  "other_versions": [
+   "72",
+   "65",
+   "60",
+   "61",
+   "58",
+   "66",
+   "64"
+  ]
+ },
+ {
+  "id": "Q030",
+  "kind": "changed since",
+  "wording": "plain",
+  "as_of": "2026-06-25",
+  "question": "As of 2026-06-25, for a Tractor Loan, up to how many lakh can a branch manager approve alone?",
+  "value": "10",
+  "source": "CIR-231",
+  "other_versions": [
+   "4",
+   "12",
+   "36",
+   "14",
+   "34",
+   "16",
+   "18"
+  ]
+ },
+ {
+  "id": "Q031",
+  "kind": "changed since",
+  "wording": "policy",
+  "as_of": "2026-03-22",
+  "question": "As of 2026-03-22, for a Tractor Loan, what is the minimum bureau score?",
+  "value": "650",
+  "source": "CIR-070",
+  "other_versions": [
+   "710",
+   "740",
+   "760",
+   "730",
+   "640",
+   "660",
+   "750"
+  ]
+ },
+ {
+  "id": "Q032",
+  "kind": "changed since",
+  "wording": "plain",
+  "as_of": "2026-05-15",
+  "question": "As of 2026-05-15, for a Loan Against Property, what does it cost a customer to close the loan early?",
+  "value": "5%",
+  "source": "CIR-014",
+  "other_versions": [
+   "3.5%",
+   "4%",
+   "1%",
+   "1.5%",
+   "0.5%",
+   "2.5%",
+   "2%"
+  ]
+ },
+ {
+  "id": "Q033",
+  "kind": "past date",
+  "wording": "policy",
+  "as_of": "2025-09-24",
+  "question": "As of 2025-09-24, for a Loan Against Property, what are the foreclosure charges?",
+  "value": "3.5%",
+  "source": "POL-3.6",
+  "other_versions": [
+   "4%",
+   "1%",
+   "1.5%",
+   "0.5%",
+   "2.5%",
+   "2%",
+   "5%"
+  ]
+ },
+ {
+  "id": "Q034",
+  "kind": "past date",
+  "wording": "plain",
+  "as_of": "2025-10-22",
+  "question": "As of 2025-10-22, for a Loan Against Property, how good does a borrower's credit history number have to be?",
+  "value": "720",
+  "source": "POL-3.3",
+  "other_versions": [
+   "710",
+   "780",
+   "690",
+   "760",
+   "680",
+   "770",
+   "670"
+  ]
+ },
+ {
+  "id": "Q035",
+  "kind": "past date",
+  "wording": "policy",
+  "as_of": "2025-08-01",
+  "question": "As of 2025-08-01, for a Personal Loan, what is the maximum tenure in months?",
+  "value": "156",
+  "source": "POL-5.4",
+  "other_versions": [
+   "108",
+   "240",
+   "180",
+   "228",
+   "96",
+   "60",
+   "24"
+  ]
+ },
+ {
+  "id": "Q036",
+  "kind": "past date",
+  "wording": "plain",
+  "as_of": "2025-08-25",
+  "question": "As of 2025-08-25, for a Home Loan, how old can the borrower be when the last instalment falls due?",
+  "value": "67",
+  "source": "POL-2.7",
+  "other_versions": [
+   "59",
+   "65",
+   "61",
+   "72",
+   "71",
+   "58",
+   "70"
+  ]
+ },
+ {
+  "id": "Q037",
+  "kind": "past date",
+  "wording": "policy",
+  "as_of": "2025-09-10",
+  "question": "As of 2025-09-10, for a Loan Against Property, what is the maximum age at maturity?",
+  "value": "63",
+  "source": "POL-3.7",
+  "other_versions": [
+   "62",
+   "58",
+   "65",
+   "73",
+   "67",
+   "64",
+   "72"
+  ]
+ },
+ {
+  "id": "Q038",
+  "kind": "past date",
+  "wording": "plain",
+  "as_of": "2025-09-24",
+  "question": "As of 2025-09-24, for a MSME Term Loan, what does it cost a customer to close the loan early?",
+  "value": "3.5%",
+  "source": "POL-7.6",
+  "other_versions": [
+   "2%",
+   "4.5%",
+   "1.5%",
+   "3%",
+   "1%",
+   "0.5%",
+   "4%"
+  ]
+ },
+ {
+  "id": "Q039",
+  "kind": "past date",
+  "wording": "policy",
+  "as_of": "2025-10-13",
+  "question": "As of 2025-10-13, for a MSME Term Loan, what is the maximum age at maturity?",
+  "value": "69",
+  "source": "POL-7.7",
+  "other_versions": [
+   "70",
+   "65",
+   "66",
+   "61",
+   "72",
+   "74",
+   "59"
+  ]
+ },
+ {
+  "id": "Q040",
+  "kind": "past date",
+  "wording": "plain",
+  "as_of": "2025-07-28",
+  "question": "As of 2025-07-28, for a MSME Term Loan, how much of the asset's worth can we lend against, at most?",
+  "value": "70%",
+  "source": "POL-7.1",
+  "other_versions": [
+   "75%",
+   "60%",
+   "85%",
+   "50%",
+   "80%",
+   "65%",
+   "90%"
+  ]
+ },
+ {
+  "id": "Q041",
+  "kind": "past date",
+  "wording": "policy",
+  "as_of": "2025-08-31",
+  "question": "As of 2025-08-31, for a Personal Loan, what is the FOIR cap?",
+  "value": "60%",
+  "source": "POL-5.2",
+  "other_versions": [
+   "55%",
+   "40%",
+   "65%",
+   "35%",
+   "50%",
+   "70%",
+   "45%"
+  ]
+ },
+ {
+  "id": "Q042",
+  "kind": "past date",
+  "wording": "plain",
+  "as_of": "2025-06-28",
+  "question": "As of 2025-06-28, for a Two-Wheeler Loan, what does it cost a customer to close the loan early?",
+  "value": "1%",
+  "source": "POL-4.6",
+  "other_versions": [
+   "2%",
+   "5%",
+   "3.5%",
+   "4.5%",
+   "4%",
+   "0.5%",
+   "2.5%"
+  ]
+ },
+ {
+  "id": "Q043",
+  "kind": "past date",
+  "wording": "policy",
+  "as_of": "2025-08-15",
+  "question": "As of 2025-08-15, for a MSME Term Loan, what is the maximum tenure in months?",
+  "value": "132",
+  "source": "POL-7.4",
+  "other_versions": [
+   "216",
+   "24",
+   "240",
+   "108",
+   "120",
+   "96",
+   "36"
+  ]
+ },
+ {
+  "id": "Q044",
+  "kind": "past date",
+  "wording": "plain",
+  "as_of": "2025-07-25",
+  "question": "As of 2025-07-25, for a Two-Wheeler Loan, what do we charge upfront for handling the application?",
+  "value": "2.75%",
+  "source": "POL-4.5",
+  "other_versions": [
+   "1.5%",
+   "2.5%",
+   "0.25%",
+   "1.75%",
+   "0.5%",
+   "0.75%",
+   "2%"
+  ]
+ },
+ {
+  "id": "Q045",
+  "kind": "past date",
+  "wording": "policy",
+  "as_of": "2025-11-22",
+  "question": "As of 2025-11-22, for a Two-Wheeler Loan, what is the minimum bureau score?",
+  "value": "700",
+  "source": "POL-4.3",
+  "other_versions": [
+   "690",
+   "740",
+   "670",
+   "680",
+   "760",
+   "640",
+   "770"
+  ]
+ },
+ {
+  "id": "Q046",
+  "kind": "past date",
+  "wording": "plain",
+  "as_of": "2025-08-06",
+  "question": "As of 2025-08-06, for a Personal Loan, how old can the borrower be when the last instalment falls due?",
+  "value": "72",
+  "source": "POL-5.7",
+  "other_versions": [
+   "65",
+   "60",
+   "61",
+   "58",
+   "66",
+   "64",
+   "73"
+  ]
+ },
+ {
+  "id": "Q047",
+  "kind": "past date",
+  "wording": "policy",
+  "as_of": "2025-08-21",
+  "question": "As of 2025-08-21, for a Two-Wheeler Loan, what is the maximum loan to value ratio?",
+  "value": "60%",
+  "source": "POL-4.1",
+  "other_versions": [
+   "70%",
+   "65%",
+   "80%",
+   "75%",
+   "90%",
+   "85%",
+   "50%"
+  ]
+ },
+ {
+  "id": "Q048",
+  "kind": "past date",
+  "wording": "plain",
+  "as_of": "2025-07-06",
+  "question": "As of 2025-07-06, for a Gold Loan, up to how many lakh can a branch manager approve alone?",
+  "value": "38",
+  "source": "POL-1.8",
+  "other_versions": [
+   "14",
+   "22",
+   "24",
+   "36",
+   "40",
+   "10",
+   "2"
+  ]
+ },
+ {
+  "id": "Q049",
+  "kind": "announced only",
+  "wording": "policy",
+  "as_of": "2025-11-03",
+  "question": "As of 2025-11-03, for a Education Loan, what is the maximum tenure in months?",
+  "value": "156",
+  "source": "POL-8.4",
+  "other_versions": [
+   "144",
+   "72",
+   "84",
+   "192",
+   "48",
+   "204",
+   "228"
+  ]
+ },
+ {
+  "id": "Q050",
+  "kind": "announced only",
+  "wording": "plain",
+  "as_of": "2025-08-13",
+  "question": "As of 2025-08-13, for a Personal Loan, up to how many lakh can a branch manager approve alone?",
+  "value": "6",
+  "source": "POL-5.8",
+  "other_versions": [
+   "36",
+   "38",
+   "20",
+   "22",
+   "10",
+   "24",
+   "4"
+  ]
+ },
+ {
+  "id": "Q051",
+  "kind": "announced only",
+  "wording": "policy",
+  "as_of": "2025-12-03",
+  "question": "As of 2025-12-03, for a Loan Against Property, what is the minimum bureau score?",
+  "value": "720",
+  "source": "POL-3.3",
+  "other_versions": [
+   "710",
+   "780",
+   "690",
+   "760",
+   "680",
+   "770",
+   "670"
+  ]
+ },
+ {
+  "id": "Q052",
+  "kind": "announced only",
+  "wording": "plain",
+  "as_of": "2025-08-11",
+  "question": "As of 2025-08-11, for a Gold Loan, how much of the asset's worth can we lend against, at most?",
+  "value": "75%",
+  "source": "POL-1.1",
+  "other_versions": [
+   "65%",
+   "55%",
+   "80%",
+   "50%",
+   "90%",
+   "60%",
+   "85%"
+  ]
+ },
+ {
+  "id": "Q053",
+  "kind": "announced only",
+  "wording": "policy",
+  "as_of": "2025-09-06",
+  "question": "As of 2025-09-06, for a Tractor Loan, what is the processing fee?",
+  "value": "3%",
+  "source": "POL-6.5",
+  "other_versions": [
+   "1.25%",
+   "1%",
+   "1.75%",
+   "2%",
+   "2.5%",
+   "0.75%",
+   "1.5%"
+  ]
+ },
+ {
+  "id": "Q054",
+  "kind": "announced only",
+  "wording": "plain",
+  "as_of": "2025-12-21",
+  "question": "As of 2025-12-21, for a Two-Wheeler Loan, how good does a borrower's credit history number have to be?",
+  "value": "700",
+  "source": "POL-4.3",
+  "other_versions": [
+   "690",
+   "740",
+   "670",
+   "680",
+   "760",
+   "640",
+   "770"
+  ]
+ },
+ {
+  "id": "Q055",
+  "kind": "announced only",
+  "wording": "policy",
+  "as_of": "2025-08-21",
+  "question": "As of 2025-08-21, for a Gold Loan, what is the branch sanction limit in lakh?",
+  "value": "38",
+  "source": "POL-1.8",
+  "other_versions": [
+   "14",
+   "22",
+   "24",
+   "36",
+   "40",
+   "10",
+   "2"
+  ]
+ },
+ {
+  "id": "Q056",
+  "kind": "announced only",
+  "wording": "plain",
+  "as_of": "2025-10-04",
+  "question": "As of 2025-10-04, for a MSME Term Loan, what share of a customer's salary may go towards EMIs?",
+  "value": "70%",
+  "source": "POL-7.2",
+  "other_versions": [
+   "65%",
+   "60%",
+   "40%",
+   "55%",
+   "35%",
+   "45%",
+   "50%"
+  ]
+ },
+ {
+  "id": "Q057",
+  "kind": "announced only",
+  "wording": "policy",
+  "as_of": "2025-12-18",
+  "question": "As of 2025-12-18, for a Gold Loan, what is the FOIR cap?",
+  "value": "55%",
+  "source": "POL-1.2",
+  "other_versions": [
+   "45%",
+   "65%",
+   "35%",
+   "70%",
+   "50%",
+   "60%",
+   "40%"
+  ]
+ },
+ {
+  "id": "Q058",
+  "kind": "announced only",
+  "wording": "plain",
+  "as_of": "2025-09-22",
+  "question": "As of 2025-09-22, for a Home Loan, over how many months can the borrower spread repayment?",
+  "value": "144",
+  "source": "POL-2.4",
+  "other_versions": [
+   "96",
+   "192",
+   "108",
+   "84",
+   "24",
+   "168",
+   "240"
+  ]
+ },
+ {
+  "id": "Q059",
+  "kind": "announced only",
+  "wording": "policy",
+  "as_of": "2025-08-19",
+  "question": "As of 2025-08-19, for a Two-Wheeler Loan, what is the processing fee?",
+  "value": "2.75%",
+  "source": "POL-4.5",
+  "other_versions": [
+   "1.5%",
+   "2.5%",
+   "0.25%",
+   "1.75%",
+   "0.5%",
+   "0.75%",
+   "2%"
+  ]
+ },
+ {
+  "id": "Q060",
+  "kind": "announced only",
+  "wording": "plain",
+  "as_of": "2025-10-08",
+  "question": "As of 2025-10-08, for a Home Loan, how old can the borrower be when the last instalment falls due?",
+  "value": "67",
+  "source": "POL-2.7",
+  "other_versions": [
+   "59",
+   "65",
+   "61",
+   "72",
+   "71",
+   "58",
+   "70"
+  ]
+ },
+ {
+  "id": "Q061",
+  "kind": "announced only",
+  "wording": "policy",
+  "as_of": "2025-09-02",
+  "question": "As of 2025-09-02, for a Tractor Loan, what is the minimum bureau score?",
+  "value": "710",
+  "source": "POL-6.3",
+  "other_versions": [
+   "740",
+   "760",
+   "730",
+   "640",
+   "660",
+   "750",
+   "650"
+  ]
+ },
+ {
+  "id": "Q062",
+  "kind": "announced only",
+  "wording": "plain",
+  "as_of": "2025-09-23",
+  "question": "As of 2025-09-23, for a Education Loan, how old can the borrower be when the last instalment falls due?",
+  "value": "61",
+  "source": "POL-8.7",
+  "other_versions": [
+   "60",
+   "64",
+   "59",
+   "70",
+   "58",
+   "74",
+   "67"
+  ]
+ },
+ {
+  "id": "Q063",
+  "kind": "announced only",
+  "wording": "policy",
+  "as_of": "2025-11-18",
+  "question": "As of 2025-11-18, for a MSME Term Loan, what is the maximum age at maturity?",
+  "value": "69",
+  "source": "POL-7.7",
+  "other_versions": [
+   "70",
+   "65",
+   "66",
+   "61",
+   "72",
+   "74",
+   "59"
+  ]
+ },
+ {
+  "id": "Q064",
+  "kind": "announced only",
+  "wording": "plain",
+  "as_of": "2025-10-28",
+  "question": "As of 2025-10-28, for a Two-Wheeler Loan, how old can the borrower be when the last instalment falls due?",
+  "value": "75",
+  "source": "POL-4.7",
+  "other_versions": [
+   "62",
+   "73",
+   "65",
+   "70",
+   "72",
+   "66",
+   "61"
+  ]
+ },
+ {
+  "id": "Q065",
+  "kind": "not in policy",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Home Loan, what is the minimum bureau score?",
+  "value": null,
+  "source": null,
+  "other_versions": []
+ },
+ {
+  "id": "Q066",
+  "kind": "not in policy",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Loan Against Property, what do we charge upfront for handling the application?",
+  "value": null,
+  "source": null,
+  "other_versions": []
+ },
+ {
+  "id": "Q067",
+  "kind": "not in policy",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Home Loan, what is the processing fee?",
+  "value": null,
+  "source": null,
+  "other_versions": []
+ },
+ {
+  "id": "Q068",
+  "kind": "not in policy",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Two-Wheeler Loan, up to how many lakh can a branch manager approve alone?",
+  "value": null,
+  "source": null,
+  "other_versions": []
+ },
+ {
+  "id": "Q069",
+  "kind": "not in policy",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a MSME Term Loan, what is the minimum bureau score?",
+  "value": null,
+  "source": null,
+  "other_versions": []
+ },
+ {
+  "id": "Q070",
+  "kind": "not in policy",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a MSME Term Loan, up to how many lakh can a branch manager approve alone?",
+  "value": null,
+  "source": null,
+  "other_versions": []
+ },
+ {
+  "id": "Q071",
+  "kind": "not in policy",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Loan Against Property, what is the maximum tenure in months?",
+  "value": null,
+  "source": null,
+  "other_versions": []
+ },
+ {
+  "id": "Q072",
+  "kind": "not in policy",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Education Loan, how much of the asset's worth can we lend against, at most?",
+  "value": null,
+  "source": null,
+  "other_versions": []
+ },
+ {
+  "id": "Q073",
+  "kind": "not in policy",
+  "wording": "policy",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Tractor Loan, what is the maximum tenure in months?",
+  "value": null,
+  "source": null,
+  "other_versions": []
+ },
+ {
+  "id": "Q074",
+  "kind": "not in policy",
+  "wording": "plain",
+  "as_of": "2026-06-01",
+  "question": "As of 2026-06-01, for a Tractor Loan, what does it cost a customer to close the loan early?",
+  "value": null,
+  "source": null,
+  "other_versions": []
+ }
+]

@@ -1,0 +1,222 @@
+{"mode": "vector", "id": "Q001", "given": ["POL-8.5", "POL-5.5", "CIR-203", "CIR-202", "CIR-198", "POL-1.5"], "text": "{\"value\":\"0.75%\",\"source\":\"POL-8.5\"}", "cost": 6.636e-05}
+{"mode": "vector", "id": "Q002", "given": ["POL-8.8", "CIR-257", "POL-5.8", "CIR-182", "CIR-179", "CIR-181"], "text": "{\"value\":\"Rs 32 lakh\",\"source\":\"POL-8.8\"}", "cost": 5.6872e-05}
+{"mode": "vector", "id": "Q003", "given": ["POL-2.6", "POL-5.6", "POL-3.6", "POL-8.6", "POL-1.6", "POL-4.6"], "text": "{\"value\":\"4%\",\"source\":\"POL-2.6\"}", "cost": 6.3994e-05}
+{"mode": "vector", "id": "Q004", "given": ["POL-1.5", "POL-1.1", "POL-1.6", "CIR-006", "POL-1.7", "CIR-195"], "text": "{\"value\":\"2%\",\"source\":\"POL-1.6\"}", "cost": 6.2625e-05}
+{"mode": "vector", "id": "Q005", "given": ["POL-4.2", "CIR-261", "POL-4.7", "CIR-105", "POL-4.1", "CIR-104"], "text": "{\"value\":\"70%\",\"source\":\"POL-4.2\"}", "cost": 5.9141775e-05}
+{"mode": "vector", "id": "Q006", "given": ["POL-5.1", "POL-5.7", "CIR-159", "CIR-157", "CIR-160", "CIR-158"], "text": "{\"value\":\"75%\",\"source\":\"POL-5.1\"}", "cost": 7.9384e-05}
+{"mode": "vector", "id": "Q007", "given": ["POL-1.7", "POL-5.7", "POL-8.7", "POL-1.4", "POL-2.7", "CIR-159"], "text": "{\"value\":\"60 years\",\"source\":\"POL-1.7\"}", "cost": 7.2e-05}
+{"mode": "vector", "id": "Q008", "given": ["CIR-159", "CIR-160", "POL-5.7", "CIR-157", "CIR-158", "CIR-156"], "text": "{\"value\": null, \"source\": null}", "cost": 9.72e-05}
+{"mode": "vector", "id": "Q009", "given": ["POL-2.2", "POL-5.2", "CIR-092", "CIR-096", "CIR-098", "CIR-094"], "text": "{\"value\":\"70%\",\"source\":\"POL-2.2\"}", "cost": 5.345e-05}
+{"mode": "vector", "id": "Q010", "given": ["CIR-203", "CIR-202", "POL-5.5", "CIR-198", "CIR-201", "CIR-200"], "text": "{\"value\": null, \"source\": null}", "cost": 8.175e-05}
+{"mode": "vector", "id": "Q011", "given": ["POL-1.4", "POL-1.7", "POL-5.4", "POL-8.4", "POL-2.4", "CIR-167"], "text": "{\"value\":\"84 months\",\"source\":\"POL-1.4\"}", "cost": 7.65e-05}
+{"mode": "vector", "id": "Q012", "given": ["POL-6.1", "POL-6.2", "POL-6.7", "CIR-137", "CIR-135", "POL-6.8"], "text": "{\"value\":\"55%\",\"source\":\"POL-6.2\"}", "cost": 5.4302e-05}
+{"mode": "vector", "id": "Q013", "given": ["POL-3.8", "POL-2.8", "POL-5.8", "POL-6.8", "CIR-235", "CIR-237"], "text": "{\"value\":\"Rs 22 lakh\",\"source\":\"POL-3.8\"}", "cost": 5.0512e-05}
+{"mode": "vector", "id": "Q014", "given": ["POL-4.4", "CIR-104", "CIR-103", "CIR-101", "CIR-105", "CIR-102"], "text": "{\"value\":\"36 months\",\"source\":\"POL-4.4\"}", "cost": 6.102e-05}
+{"mode": "vector", "id": "Q015", "given": ["POL-8.3", "POL-5.3", "POL-3.3", "POL-1.3", "CIR-086", "POL-4.3"], "text": "{\"value\":\"710\",\"source\":\"POL-8.3\"}", "cost": 6.72e-05}
+{"mode": "vector", "id": "Q016", "given": ["POL-1.7", "POL-1.3", "CIR-006", "CIR-253", "CIR-255", "CIR-016"], "text": "{\"value\":\"670\",\"source\":\"POL-1.3\"}", "cost": 2.1e-05}
+{"mode": "vector", "id": "Q017", "given": ["POL-6.1", "CIR-140", "CIR-136", "CIR-137", "CIR-139", "CIR-135"], "text": "{\"value\":\"65%\",\"source\":\"CIR-140\"}", "cost": 9.3002e-05}
+{"mode": "vector", "id": "Q018", "given": ["CIR-205", "CIR-209", "CIR-206", "CIR-208", "CIR-210", "CIR-207"], "text": "{\"value\":\"36 months\",\"source\":\"CIR-210\"}", "cost": 0.00019224}
+{"mode": "vector", "id": "Q019", "given": ["CIR-125", "CIR-122", "CIR-126", "POL-8.6", "CIR-124", "CIR-123"], "text": "{\"value\":\"4%\",\"source\":\"CIR-126\"}", "cost": 7.975e-05}
+{"mode": "vector", "id": "Q020", "given": ["POL-3.1", "POL-1.4", "POL-6.1", "CIR-022", "CIR-028", "CIR-164"], "text": "{\"value\": null, \"source\": null}", "cost": 6.912e-05}
+{"mode": "vector", "id": "Q021", "given": ["POL-4.5", "CIR-111", "CIR-108", "CIR-109", "CIR-106", "CIR-112"], "text": "{\"value\":\"2%\",\"source\":\"CIR-112\"}", "cost": 0.0001236}
+{"mode": "vector", "id": "Q022", "given": ["CIR-219", "CIR-222", "CIR-224", "CIR-220", "CIR-218", "CIR-221"], "text": "{\"value\":\"24 months\",\"source\":\"CIR-224\"}", "cost": 0.00015099}
+{"mode": "vector", "id": "Q023", "given": ["POL-7.2", "CIR-118", "CIR-113", "CIR-117", "CIR-116", "CIR-114"], "text": "{\"value\":\"45%\",\"source\":\"CIR-118\"}", "cost": 7.299e-05}
+{"mode": "vector", "id": "Q024", "given": ["CIR-056", "CIR-052", "CIR-051", "CIR-055", "CIR-054", "CIR-053"], "text": "{\"value\":\"59 years\",\"source\":\"CIR-056\"}", "cost": 6.40134e-05}
+{"mode": "vector", "id": "Q025", "given": ["POL-2.8", "CIR-235", "CIR-237", "CIR-238", "CIR-234", "CIR-233"], "text": "{\"value\":\"Rs 10 lakh\",\"source\":\"CIR-238\"}", "cost": 0.000131625}
+{"mode": "vector", "id": "Q026", "given": ["CIR-203", "CIR-202", "CIR-198", "POL-5.5", "CIR-201", "CIR-199"], "text": "{\"value\":\"1.5%\",\"source\":\"CIR-203\"}", "cost": 7.0612e-05}
+{"mode": "vector", "id": "Q027", "given": ["POL-1.1", "CIR-007", "CIR-006", "CIR-003", "CIR-004", "CIR-001"], "text": "{\"value\":\"85%\",\"source\":\"CIR-007\"}", "cost": 0.00010902}
+{"mode": "vector", "id": "Q028", "given": ["POL-5.2", "CIR-092", "CIR-094", "POL-5.4", "CIR-097", "CIR-096"], "text": "{\"value\":\"70%\",\"source\":\"CIR-097\"}", "cost": 2.642e-05}
+{"mode": "vector", "id": "Q029", "given": ["POL-5.7", "CIR-159", "CIR-158", "CIR-160", "CIR-156", "CIR-155"], "text": "{\"value\":\"64 years\",\"source\":\"CIR-160\"}", "cost": 0.0001932}
+{"mode": "vector", "id": "Q030", "given": ["CIR-230", "CIR-228", "CIR-225", "CIR-229", "CIR-231", "POL-6.8"], "text": "{\"value\":\"Rs 10 lakh\",\"source\":\"CIR-231\"}", "cost": 7.3252e-05}
+{"mode": "vector", "id": "Q031", "given": ["POL-6.3", "CIR-066", "CIR-067", "CIR-069", "CIR-070", "CIR-064"], "text": "{\"value\":\"650\",\"source\":\"CIR-070\"}", "cost": 0.00012588}
+{"mode": "vector", "id": "Q032", "given": ["POL-5.6", "POL-3.6", "CIR-014", "POL-3.1", "CIR-010", "CIR-009"], "text": "{\"value\":\"5%\",\"source\":\"CIR-014\"}", "cost": 0.00011702}
+{"mode": "vector", "id": "Q033", "given": ["POL-3.6", "POL-2.6", "POL-5.6", "CIR-009", "CIR-008", "CIR-010"], "text": "{\"value\":\"3.5%\",\"source\":\"POL-3.6\"}", "cost": 7.6684e-05}
+{"mode": "vector", "id": "Q034", "given": ["CIR-090", "CIR-088", "CIR-091", "CIR-089", "CIR-085", "CIR-087"], "text": "{\"value\": null, \"source\": null}", "cost": 8.0984e-05}
+{"mode": "vector", "id": "Q035", "given": ["POL-5.4", "CIR-218", "CIR-219", "CIR-222", "CIR-221", "CIR-224"], "text": "{\"value\":\"156 months\",\"source\":\"POL-5.4\"}", "cost": 7.305e-05}
+{"mode": "vector", "id": "Q036", "given": ["CIR-189", "CIR-184", "CIR-186", "CIR-188", "CIR-183", "CIR-187"], "text": "{\"value\": null, \"source\": null}", "cost": 6.06096e-05}
+{"mode": "vector", "id": "Q037", "given": ["POL-3.7", "CIR-036", "CIR-037", "CIR-038", "POL-2.7", "CIR-039"], "text": "{\"value\":\"63 years\",\"source\":\"POL-3.7\"}", "cost": 9.216e-05}
+{"mode": "vector", "id": "Q038", "given": ["POL-7.5", "CIR-059", "CIR-058", "POL-7.6", "CIR-062", "CIR-063"], "text": "{\"value\":\"3.5%\",\"source\":\"POL-7.6\"}", "cost": 9.3296e-05}
+{"mode": "vector", "id": "Q039", "given": ["POL-7.7", "CIR-050", "CIR-052", "CIR-051", "CIR-055", "CIR-054"], "text": "{\"value\":\"69 years\",\"source\":\"POL-7.7\"}", "cost": 0.00011306}
+{"mode": "vector", "id": "Q040", "given": ["CIR-150", "CIR-152", "CIR-148", "CIR-149", "POL-7.1", "CIR-153"], "text": "{\"value\":\"70%\",\"source\":\"POL-7.1\"}", "cost": 6.2512e-05}
+{"mode": "vector", "id": "Q041", "given": ["CIR-092", "CIR-094", "CIR-098", "POL-5.2", "CIR-095", "CIR-096"], "text": "{\"value\":\"60%\",\"source\":\"POL-5.2\"}", "cost": 6.9832e-05}
+{"mode": "vector", "id": "Q042", "given": ["CIR-109", "CIR-108", "CIR-110", "CIR-112", "CIR-111", "CIR-107"], "text": "{\"value\": null, \"source\": null}", "cost": 8.793e-05}
+{"mode": "vector", "id": "Q043", "given": ["POL-7.4", "CIR-206", "CIR-204", "CIR-207", "CIR-208", "CIR-209"], "text": "{\"value\": \"132 months\", \"source\": \"POL-7.4\"}", "cost": 6.3112e-05}
+{"mode": "vector", "id": "Q044", "given": ["POL-4.5", "CIR-109", "CIR-108", "CIR-111", "CIR-110", "CIR-112"], "text": "{\"value\":\"2.75%\",\"source\":\"POL-4.5\"}", "cost": 0.0001268}
+{"mode": "vector", "id": "Q045", "given": ["POL-4.3", "CIR-247", "CIR-248", "CIR-252", "CIR-249", "CIR-251"], "text": "{\"value\":\"700\",\"source\":\"POL-4.3\"}", "cost": 7.515e-05}
+{"mode": "vector", "id": "Q046", "given": ["CIR-159", "CIR-156", "CIR-160", "CIR-155", "CIR-158", "CIR-157"], "text": "{\"value\": null, \"source\": null}", "cost": 8.07e-05}
+{"mode": "vector", "id": "Q047", "given": ["POL-4.1", "CIR-072", "CIR-073", "CIR-076", "CIR-075", "CIR-077"], "text": "{\"value\":\"60%\",\"source\":\"POL-4.1\"}", "cost": 5.3253e-05}
+{"mode": "vector", "id": "Q048", "given": ["CIR-196", "CIR-195", "CIR-192", "CIR-194", "CIR-193", "POL-1.8"], "text": "{\"value\":\"Rs 38 lakh\",\"source\":\"POL-1.8\"}", "cost": 8.016855e-05}
+{"mode": "vector", "id": "Q049", "given": ["POL-8.4", "CIR-162", "CIR-164", "CIR-163", "CIR-167", "CIR-168"], "text": "{\"value\":\"156 months\",\"source\":\"POL-8.4\"}", "cost": 8.526e-05}
+{"mode": "vector", "id": "Q050", "given": ["CIR-257", "CIR-177", "CIR-179", "CIR-176", "CIR-178", "CIR-182"], "text": "{\"value\": null, \"source\": null}", "cost": 8.895e-05}
+{"mode": "vector", "id": "Q051", "given": ["POL-3.3", "CIR-089", "CIR-090", "CIR-086", "CIR-085", "CIR-091"], "text": "{\"value\":\"720\",\"source\":\"POL-3.3\"}", "cost": 8.235e-05}
+{"mode": "vector", "id": "Q052", "given": ["CIR-003", "POL-1.1", "CIR-006", "CIR-004", "CIR-005", "CIR-002"], "text": "{\"value\":\"75%\",\"source\":\"POL-1.1\"}", "cost": 9.576e-05}
+{"mode": "vector", "id": "Q053", "given": ["POL-6.5", "CIR-133", "CIR-131", "CIR-130", "CIR-127", "CIR-132"], "text": "{\"value\":\"3%\",\"source\":\"POL-6.5\"}", "cost": 9.395e-05}
+{"mode": "vector", "id": "Q054", "given": ["CIR-248", "CIR-247", "CIR-250", "CIR-249", "CIR-246", "CIR-252"], "text": "{\"value\": null, \"source\": null}", "cost": 9.264e-05}
+{"mode": "vector", "id": "Q055", "given": ["POL-1.8", "CIR-191", "CIR-192", "CIR-196", "CIR-190", "CIR-193"], "text": "{\"value\":\"Rs 38 lakh\",\"source\":\"POL-1.8\"}", "cost": 0.00012056}
+{"mode": "vector", "id": "Q056", "given": ["POL-7.7", "POL-7.2", "CIR-205", "CIR-206", "CIR-204", "POL-7.1"], "text": "{\"value\":\"70%\",\"source\":\"POL-7.2\"}", "cost": 5.571e-05}
+{"mode": "vector", "id": "Q057", "given": ["CIR-016", "CIR-015", "POL-1.2", "CIR-019", "CIR-018", "CIR-020"], "text": "{\"value\":\"55%\",\"source\":\"POL-1.2\"}", "cost": 9.81e-05}
+{"mode": "vector", "id": "Q058", "given": ["CIR-049", "CIR-044", "CIR-043", "CIR-045", "POL-2.4", "CIR-047"], "text": "{\"value\":\"144 months\",\"source\":\"POL-2.4\"}", "cost": 3.086e-05}
+{"mode": "vector", "id": "Q059", "given": ["POL-4.5", "CIR-109", "CIR-108", "CIR-111", "CIR-106", "CIR-107"], "text": "{\"value\":\"2.75%\",\"source\":\"POL-4.5\"}", "cost": 9.81e-05}
+{"mode": "vector", "id": "Q060", "given": ["CIR-189", "CIR-184", "CIR-186", "CIR-188", "CIR-187", "CIR-183"], "text": "{\"value\": null, \"source\": null}", "cost": 0.0001042}
+{"mode": "vector", "id": "Q061", "given": ["POL-6.3", "CIR-067", "CIR-065", "CIR-066", "CIR-069", "CIR-064"], "text": "{\"value\":\"710\",\"source\":\"POL-6.3\"}", "cost": 9.03e-05}
+{"mode": "vector", "id": "Q062", "given": ["CIR-170", "CIR-171", "CIR-173", "CIR-169", "CIR-175", "CIR-172"], "text": "{\"value\": null, \"source\": null}", "cost": 0.00011448}
+{"mode": "vector", "id": "Q063", "given": ["POL-7.7", "CIR-051", "CIR-050", "CIR-052", "CIR-055", "CIR-054"], "text": "{\"value\":\"69 years\",\"source\":\"POL-7.7\"}", "cost": 8.09e-05}
+{"mode": "vector", "id": "Q064", "given": ["CIR-101", "CIR-103", "CIR-104", "CIR-100", "CIR-099", "CIR-102"], "text": "{\"value\": null, \"source\": null}", "cost": 0.0001135}
+{"mode": "vector", "id": "Q065", "given": ["POL-5.3", "POL-3.3", "POL-8.3", "CIR-091", "CIR-086", "CIR-090"], "text": "{\"value\": null, \"source\": null}", "cost": 1.792e-05}
+{"mode": "vector", "id": "Q066", "given": ["POL-3.6", "CIR-011", "CIR-014", "CIR-010", "CIR-012", "CIR-009"], "text": "{\"value\": null, \"source\": null}", "cost": 6.2475e-05}
+{"mode": "vector", "id": "Q067", "given": ["POL-5.5", "CIR-203", "CIR-202", "CIR-198", "CIR-201", "CIR-199"], "text": "{\"value\": null, \"source\": null}", "cost": 5.577495e-05}
+{"mode": "vector", "id": "Q068", "given": ["CIR-257", "POL-6.8", "CIR-230", "POL-5.8", "CIR-182", "CIR-228"], "text": "{\"value\": null, \"source\": null}", "cost": 6.642e-05}
+{"mode": "vector", "id": "Q069", "given": ["POL-8.3", "POL-7.7", "POL-5.3", "CIR-056", "CIR-051", "POL-1.3"], "text": "{\"value\": null, \"source\": null}", "cost": 4.8462e-05}
+{"mode": "vector", "id": "Q070", "given": ["POL-5.8", "CIR-257", "CIR-182", "CIR-181", "CIR-179", "CIR-176"], "text": "{\"value\": null, \"source\": null}", "cost": 0.00010368}
+{"mode": "vector", "id": "Q071", "given": ["POL-2.4", "POL-5.4", "CIR-048", "CIR-049", "CIR-046", "CIR-223"], "text": "{\"value\": null, \"source\": null}", "cost": 4.135e-05}
+{"mode": "vector", "id": "Q072", "given": ["POL-8.7", "CIR-125", "CIR-124", "CIR-167", "CIR-120", "CIR-164"], "text": "{\"value\": null, \"source\": null}", "cost": 5.7982e-05}
+{"mode": "vector", "id": "Q073", "given": ["POL-6.7", "CIR-216", "CIR-217", "CIR-215", "CIR-213", "POL-4.4"], "text": "{\"value\": null, \"source\": null}", "cost": 7.59e-05}
+{"mode": "vector", "id": "Q074", "given": ["POL-6.5", "CIR-131", "CIR-133", "CIR-130", "POL-6.1", "CIR-132"], "text": "{\"value\": null, \"source\": null}", "cost": 9.826e-05}
+{"mode": "hybrid", "id": "Q001", "given": ["POL-8.5", "CIR-203", "CIR-202", "POL-5.5", "POL-1.5", "CIR-131"], "text": "{\"value\":\"0.75%\",\"source\":\"POL-8.5\"}", "cost": 5.2592e-05}
+{"mode": "hybrid", "id": "Q002", "given": ["POL-8.8", "CIR-182", "CIR-181", "CIR-195", "CIR-196", "CIR-238"], "text": "{\"value\":\"Rs 32 lakh\",\"source\":\"POL-8.8\"}", "cost": 0.00012117}
+{"mode": "hybrid", "id": "Q003", "given": ["POL-2.6", "POL-5.6", "POL-8.6", "CIR-125", "CIR-012", "CIR-011"], "text": "{\"value\":\"4%\",\"source\":\"POL-2.6\"}", "cost": 4.7655e-05}
+{"mode": "hybrid", "id": "Q004", "given": ["POL-1.5", "CIR-006", "CIR-195", "CIR-007", "CIR-020", "CIR-019"], "text": "{\"value\": null, \"source\": null}", "cost": 4.745e-05}
+{"mode": "hybrid", "id": "Q005", "given": ["CIR-261", "CIR-112", "POL-4.2", "CIR-110", "CIR-108", "CIR-111"], "text": "{\"value\":\"70%\",\"source\":\"POL-4.2\"}", "cost": 6.4952e-05}
+{"mode": "hybrid", "id": "Q006", "given": ["CIR-203", "CIR-159", "CIR-202", "CIR-160", "CIR-220", "CIR-096"], "text": "{\"value\": null, \"source\": null}", "cost": 0.00010258}
+{"mode": "hybrid", "id": "Q007", "given": ["POL-1.7", "CIR-160", "CIR-159", "CIR-173", "CIR-040", "CIR-019"], "text": "{\"value\":\"60 years\",\"source\":\"POL-1.7\"}", "cost": 8.2125e-05}
+{"mode": "hybrid", "id": "Q008", "given": ["POL-5.3", "CIR-203", "CIR-202", "CIR-091", "CIR-160", "CIR-159"], "text": "{\"value\":\"750\",\"source\":\"POL-5.3\"}", "cost": 5.823e-05}
+{"mode": "hybrid", "id": "Q009", "given": ["CIR-092", "POL-2.2", "CIR-096", "CIR-020", "CIR-019", "CIR-097"], "text": "{\"value\":\"70%\",\"source\":\"POL-2.2\"}", "cost": 0.00010144}
+{"mode": "hybrid", "id": "Q010", "given": ["CIR-203", "CIR-202", "CIR-198", "CIR-201", "CIR-260", "CIR-197"], "text": "{\"value\": null, \"source\": null}", "cost": 3.879e-05}
+{"mode": "hybrid", "id": "Q011", "given": ["POL-1.4", "CIR-220", "CIR-165", "CIR-223", "CIR-164", "CIR-224"], "text": "{\"value\":\"84 months\",\"source\":\"POL-1.4\"}", "cost": 6.136515e-05}
+{"mode": "hybrid", "id": "Q012", "given": ["CIR-231", "CIR-068", "CIR-069", "CIR-135", "CIR-131", "CIR-230"], "text": "{\"value\": null, \"source\": null}", "cost": 5.8242e-05}
+{"mode": "hybrid", "id": "Q013", "given": ["POL-3.8", "CIR-238", "CIR-182", "CIR-231", "CIR-181", "CIR-091"], "text": "{\"value\":\"Rs 22 lakh\",\"source\":\"POL-3.8\"}", "cost": 0.00011566}
+{"mode": "hybrid", "id": "Q014", "given": ["CIR-103", "POL-4.4", "CIR-111", "CIR-112", "CIR-261", "CIR-102"], "text": "{\"value\":\"36 months\",\"source\":\"POL-4.4\"}", "cost": 0.00011355}
+{"mode": "hybrid", "id": "Q015", "given": ["POL-8.3", "CIR-091", "POL-5.3", "CIR-068", "CIR-086", "POL-1.3"], "text": "{\"value\":\"710\",\"source\":\"POL-8.3\"}", "cost": 8.856e-05}
+{"mode": "hybrid", "id": "Q016", "given": ["POL-1.3", "CIR-006", "CIR-019", "CIR-020", "POL-1.5", "CIR-253"], "text": "{\"value\":\"670\",\"source\":\"POL-1.3\"}", "cost": 5.139e-05}
+{"mode": "hybrid", "id": "Q017", "given": ["CIR-136", "CIR-140", "CIR-137", "CIR-139", "CIR-134", "CIR-135"], "text": "{\"value\":\"65%\",\"source\":\"CIR-140\"}", "cost": 6.858e-05}
+{"mode": "hybrid", "id": "Q018", "given": ["CIR-209", "CIR-210", "CIR-208", "CIR-205", "CIR-206", "CIR-207"], "text": "{\"value\":\"36 months\",\"source\":\"CIR-210\"}", "cost": 6.4992e-05}
+{"mode": "hybrid", "id": "Q019", "given": ["CIR-125", "CIR-126", "CIR-123", "CIR-121", "POL-8.6", "CIR-122"], "text": "{\"value\":\"4%\",\"source\":\"CIR-126\"}", "cost": 0.000125375}
+{"mode": "hybrid", "id": "Q020", "given": ["CIR-028", "CIR-145", "CIR-022", "CIR-147", "CIR-024", "CIR-143"], "text": "{\"value\":\"55%\",\"source\":\"CIR-147\"}", "cost": 7.0802e-05}
+{"mode": "hybrid", "id": "Q021", "given": ["POL-4.5", "CIR-111", "CIR-112", "CIR-108", "CIR-109", "CIR-110"], "text": "{\"value\":\"2%\",\"source\":\"CIR-112\"}", "cost": 0.00010362}
+{"mode": "hybrid", "id": "Q022", "given": ["CIR-224", "CIR-222", "CIR-223", "CIR-219", "CIR-220", "CIR-218"], "text": "{\"value\":\"24 months\",\"source\":\"CIR-224\"}", "cost": 0.0001083}
+{"mode": "hybrid", "id": "Q023", "given": ["CIR-118", "POL-7.2", "CIR-119", "CIR-117", "CIR-116", "CIR-113"], "text": "{\"value\":\"50%\",\"source\":\"CIR-119\"}", "cost": 0.0001197}
+{"mode": "hybrid", "id": "Q024", "given": ["CIR-052", "CIR-056", "CIR-055", "CIR-054", "CIR-053", "CIR-051"], "text": "{\"value\":\"59 years\",\"source\":\"CIR-056\"}", "cost": 0.0001086}
+{"mode": "hybrid", "id": "Q025", "given": ["CIR-238", "CIR-237", "CIR-235", "CIR-236", "CIR-234", "CIR-233"], "text": "{\"value\":\"Rs 10 lakh\",\"source\":\"CIR-238\"}", "cost": 0.000118425}
+{"mode": "hybrid", "id": "Q026", "given": ["CIR-203", "POL-5.5", "CIR-202", "CIR-198", "CIR-201", "CIR-197"], "text": "{\"value\":\"1.5%\",\"source\":\"CIR-203\"}", "cost": 9.786e-05}
+{"mode": "hybrid", "id": "Q027", "given": ["CIR-007", "CIR-001", "CIR-006", "CIR-003", "CIR-255", "CIR-004"], "text": "{\"value\":\"85%\",\"source\":\"CIR-007\"}", "cost": 0.00011331}
+{"mode": "hybrid", "id": "Q028", "given": ["CIR-203", "CIR-201", "CIR-202", "CIR-198", "CIR-197", "POL-5.2"], "text": "{\"value\":\"60%\",\"source\":\"POL-5.2\"}", "cost": 7.6435e-05}
+{"mode": "hybrid", "id": "Q029", "given": ["POL-5.7", "CIR-155", "CIR-159", "CIR-160", "CIR-161", "CIR-158"], "text": "{\"value\":\"73 years\",\"source\":\"CIR-161\"}", "cost": 0.00017787}
+{"mode": "hybrid", "id": "Q030", "given": ["CIR-231", "CIR-227", "CIR-230", "CIR-228", "CIR-229", "CIR-225"], "text": "{\"value\":\"Rs 10 lakh\",\"source\":\"CIR-231\"}", "cost": 0.00010443}
+{"mode": "hybrid", "id": "Q031", "given": ["POL-6.3", "CIR-070", "CIR-069", "CIR-067", "CIR-066", "CIR-068"], "text": "{\"value\":\"650\",\"source\":\"CIR-070\"}", "cost": 6.7972e-05}
+{"mode": "hybrid", "id": "Q032", "given": ["CIR-014", "CIR-013", "CIR-023", "CIR-012", "CIR-026", "CIR-010"], "text": "{\"value\":\"5%\",\"source\":\"CIR-014\"}", "cost": 3.17e-05}
+{"mode": "hybrid", "id": "Q033", "given": ["POL-3.6", "CIR-010", "CIR-008", "CIR-009", "CIR-012", "CIR-011"], "text": "{\"value\":\"3.5%\",\"source\":\"POL-3.6\"}", "cost": 0.00010214}
+{"mode": "hybrid", "id": "Q034", "given": ["CIR-085", "CIR-090", "CIR-088", "CIR-091", "CIR-087", "CIR-089"], "text": "{\"value\": null, \"source\": null}", "cost": 9.3384e-05}
+{"mode": "hybrid", "id": "Q035", "given": ["CIR-218", "CIR-222", "CIR-219", "CIR-221", "CIR-220", "CIR-254"], "text": "{\"value\": null, \"source\": null}", "cost": 6.96e-05}
+{"mode": "hybrid", "id": "Q036", "given": ["CIR-184", "CIR-183", "CIR-185", "CIR-186", "CIR-044", "CIR-043"], "text": "{\"value\": null, \"source\": null}", "cost": 6.525e-05}
+{"mode": "hybrid", "id": "Q037", "given": ["CIR-036", "CIR-037", "CIR-038", "POL-3.7", "CIR-039", "CIR-040"], "text": "{\"value\":\"63 years\",\"source\":\"POL-3.7\"}", "cost": 0.00010926}
+{"mode": "hybrid", "id": "Q038", "given": ["POL-7.5", "CIR-059", "CIR-205", "CIR-058", "CIR-153", "CIR-206"], "text": "{\"value\": null, \"source\": null}", "cost": 0.00010382}
+{"mode": "hybrid", "id": "Q039", "given": ["CIR-050", "CIR-051", "CIR-052", "POL-7.7", "CIR-055", "CIR-205"], "text": "{\"value\":\"69 years\",\"source\":\"POL-7.7\"}", "cost": 6.6912e-05}
+{"mode": "hybrid", "id": "Q040", "given": ["CIR-050", "CIR-150", "CIR-051", "CIR-052", "CIR-152", "CIR-149"], "text": "{\"value\": null, \"source\": null}", "cost": 5.645e-05}
+{"mode": "hybrid", "id": "Q041", "given": ["CIR-092", "CIR-094", "CIR-093", "CIR-155", "CIR-095", "POL-5.2"], "text": "{\"value\":\"60%\",\"source\":\"POL-5.2\"}", "cost": 8.6625e-05}
+{"mode": "hybrid", "id": "Q042", "given": ["CIR-109", "CIR-110", "CIR-108", "CIR-111", "CIR-107", "CIR-106"], "text": "{\"value\": null, \"source\": null}", "cost": 0.00011}
+{"mode": "hybrid", "id": "Q043", "given": ["CIR-204", "CIR-206", "CIR-207", "POL-7.4", "CIR-259", "CIR-208"], "text": "{\"value\":\"132 months\",\"source\":\"POL-7.4\"}", "cost": 8.715e-05}
+{"mode": "hybrid", "id": "Q044", "given": ["CIR-108", "CIR-109", "CIR-110", "POL-4.5", "CIR-111", "CIR-079"], "text": "{\"value\":\"2.75%\",\"source\":\"POL-4.5\"}", "cost": 9.123e-05}
+{"mode": "hybrid", "id": "Q045", "given": ["POL-4.3", "CIR-247", "CIR-246", "CIR-248", "CIR-252", "CIR-249"], "text": "{\"value\":\"700\",\"source\":\"POL-4.3\"}", "cost": 6.4812e-05}
+{"mode": "hybrid", "id": "Q046", "given": ["CIR-155", "CIR-156", "CIR-159", "CIR-158", "CIR-220", "CIR-157"], "text": "{\"value\": null, \"source\": null}", "cost": 6.9672e-05}
+{"mode": "hybrid", "id": "Q047", "given": ["CIR-072", "CIR-073", "CIR-071", "POL-4.1", "CIR-074", "CIR-076"], "text": "{\"value\":\"60%\",\"source\":\"POL-4.1\"}", "cost": 7.661115e-05}
+{"mode": "hybrid", "id": "Q048", "given": ["CIR-192", "CIR-194", "CIR-190", "CIR-193", "CIR-191", "CIR-196"], "text": "{\"value\": null, \"source\": null}", "cost": 9.5e-05}
+{"mode": "hybrid", "id": "Q049", "given": ["CIR-162", "CIR-163", "CIR-164", "CIR-167", "POL-8.4", "CIR-166"], "text": "{\"value\":\"156 months\",\"source\":\"POL-8.4\"}", "cost": 0.00015912}
+{"mode": "hybrid", "id": "Q050", "given": ["CIR-177", "CIR-178", "CIR-176", "CIR-257", "CIR-179", "CIR-180"], "text": "{\"value\": null, \"source\": null}", "cost": 0.0001142}
+{"mode": "hybrid", "id": "Q051", "given": ["CIR-089", "CIR-085", "CIR-086", "CIR-087", "POL-3.3", "CIR-090"], "text": "{\"value\":\"720\",\"source\":\"POL-3.3\"}", "cost": 9.054e-05}
+{"mode": "hybrid", "id": "Q052", "given": ["CIR-002", "CIR-001", "CIR-004", "CIR-005", "CIR-253", "CIR-015"], "text": "{\"value\": null, \"source\": null}", "cost": 9.72e-05}
+{"mode": "hybrid", "id": "Q053", "given": ["POL-6.5", "CIR-127", "CIR-130", "CIR-128", "CIR-131", "CIR-129"], "text": "{\"value\":\"3%\",\"source\":\"POL-6.5\"}", "cost": 7.29e-05}
+{"mode": "hybrid", "id": "Q054", "given": ["CIR-247", "CIR-246", "CIR-248", "POL-4.3", "CIR-250", "CIR-252"], "text": "{\"value\":\"700\",\"source\":\"POL-4.3\"}", "cost": 6.7172e-05}
+{"mode": "hybrid", "id": "Q055", "given": ["CIR-191", "CIR-190", "CIR-192", "CIR-194", "CIR-193", "POL-1.8"], "text": "{\"value\":\"Rs 38 lakh\",\"source\":\"POL-1.8\"}", "cost": 6.8402e-05}
+{"mode": "hybrid", "id": "Q056", "given": ["CIR-205", "CIR-206", "CIR-150", "CIR-113", "CIR-114", "CIR-115"], "text": "{\"value\": null, \"source\": null}", "cost": 0.000120384}
+{"mode": "hybrid", "id": "Q057", "given": ["CIR-015", "CIR-016", "POL-1.2", "CIR-003", "CIR-018", "CIR-020"], "text": "{\"value\":\"55%\",\"source\":\"POL-1.2\"}", "cost": 0.00011052}
+{"mode": "hybrid", "id": "Q058", "given": ["CIR-045", "CIR-043", "CIR-044", "CIR-262", "CIR-046", "CIR-047"], "text": "{\"value\": null, \"source\": null}", "cost": 0.0001464}
+{"mode": "hybrid", "id": "Q059", "given": ["POL-4.5", "CIR-106", "CIR-109", "CIR-107", "CIR-108", "CIR-261"], "text": "{\"value\":\"2.75%\",\"source\":\"POL-4.5\"}", "cost": 8.985e-05}
+{"mode": "hybrid", "id": "Q060", "given": ["CIR-184", "CIR-183", "CIR-189", "CIR-043", "CIR-186", "CIR-185"], "text": "{\"value\": null, \"source\": null}", "cost": 0.00012384}
+{"mode": "hybrid", "id": "Q061", "given": ["CIR-065", "CIR-067", "CIR-066", "POL-6.3", "CIR-064", "CIR-069"], "text": "{\"value\":\"710\",\"source\":\"POL-6.3\"}", "cost": 6.84e-05}
+{"mode": "hybrid", "id": "Q062", "given": ["CIR-170", "CIR-169", "CIR-171", "CIR-162", "CIR-173", "CIR-172"], "text": "{\"value\": null, \"source\": null}", "cost": 6.822e-05}
+{"mode": "hybrid", "id": "Q063", "given": ["CIR-051", "CIR-050", "POL-7.7", "CIR-052", "CIR-055", "CIR-054"], "text": "{\"value\":\"69 years\",\"source\":\"POL-7.7\"}", "cost": 7.2572e-05}
+{"mode": "hybrid", "id": "Q064", "given": ["CIR-099", "CIR-101", "CIR-100", "CIR-109", "CIR-072", "CIR-108"], "text": "{\"value\": null, \"source\": null}", "cost": 0.00012112}
+{"mode": "hybrid", "id": "Q065", "given": ["CIR-091", "POL-5.3", "CIR-068", "CIR-086", "POL-8.3", "CIR-088"], "text": "{\"value\": null, \"source\": null}", "cost": 7.9575e-05}
+{"mode": "hybrid", "id": "Q066", "given": ["CIR-011", "CIR-012", "CIR-014", "CIR-013", "CIR-010", "CIR-009"], "text": "{\"value\": null, \"source\": null}", "cost": 5.255e-05}
+{"mode": "hybrid", "id": "Q067", "given": ["CIR-203", "CIR-202", "POL-5.5", "POL-1.5", "POL-8.5", "CIR-131"], "text": "{\"value\": null, \"source\": null}", "cost": 5.814e-05}
+{"mode": "hybrid", "id": "Q068", "given": ["CIR-231", "CIR-248", "CIR-252", "CIR-261", "CIR-230", "CIR-247"], "text": "{\"value\": null, \"source\": null}", "cost": 5.2965e-05}
+{"mode": "hybrid", "id": "Q069", "given": ["POL-8.3", "POL-5.3", "POL-1.3", "POL-3.3", "POL-6.3", "CIR-068"], "text": "{\"value\": null, \"source\": null}", "cost": 4.26888e-05}
+{"mode": "hybrid", "id": "Q070", "given": ["CIR-182", "CIR-181", "CIR-238", "CIR-209", "CIR-257", "POL-7.5"], "text": "{\"value\": null, \"source\": null}", "cost": 0.000104895}
+{"mode": "hybrid", "id": "Q071", "given": ["CIR-040", "CIR-038", "CIR-039", "CIR-048", "CIR-223", "CIR-036"], "text": "{\"value\": null, \"source\": null}", "cost": 1.906e-05}
+{"mode": "hybrid", "id": "Q072", "given": ["CIR-125", "CIR-126", "CIR-164", "CIR-173", "CIR-124", "CIR-120"], "text": "{\"value\": null, \"source\": null}", "cost": 4.9275e-05}
+{"mode": "hybrid", "id": "Q073", "given": ["CIR-215", "CIR-213", "CIR-216", "CIR-217", "CIR-223", "CIR-220"], "text": "{\"value\": null, \"source\": null}", "cost": 5.6092575e-05}
+{"mode": "hybrid", "id": "Q074", "given": ["CIR-131", "CIR-133", "CIR-132", "CIR-130", "POL-6.5", "CIR-127"], "text": "{\"value\": null, \"source\": null}", "cost": 5.7712e-05}
+{"mode": "dated", "id": "Q001", "given": ["POL-8.5", "CIR-203", "POL-1.5", "CIR-133", "POL-7.5", "CIR-112"], "text": "{\"value\":\"0.75%\",\"source\":\"POL-8.5\"}", "cost": 7.115e-05}
+{"mode": "dated", "id": "Q002", "given": ["POL-8.8", "CIR-182", "CIR-196", "CIR-237", "CIR-230", "CIR-126"], "text": "{\"value\":\"Rs 32 lakh\",\"source\":\"POL-8.8\"}", "cost": 7.41e-05}
+{"mode": "dated", "id": "Q003", "given": ["POL-2.6", "POL-5.6", "CIR-126", "CIR-014", "POL-1.6", "CIR-063"], "text": "{\"value\":\"4%\",\"source\":\"POL-2.6\"}", "cost": 9.873e-05}
+{"mode": "dated", "id": "Q004", "given": ["POL-1.5", "CIR-007", "CIR-196", "CIR-019", "POL-1.6", "CIR-203"], "text": "{\"value\":\"2% of the outstanding principal\",\"source\":\"POL-1.6\"}", "cost": 6.2832e-05}
+{"mode": "dated", "id": "Q005", "given": ["CIR-112", "POL-4.2", "CIR-250", "CIR-084", "CIR-105", "CIR-077"], "text": "{\"value\":\"70%\",\"source\":\"POL-4.2\"}", "cost": 9.238e-05}
+{"mode": "dated", "id": "Q006", "given": ["CIR-203", "CIR-161", "CIR-224", "CIR-098", "CIR-042", "CIR-090"], "text": "{\"value\": null, \"source\": null}", "cost": 8.3888e-05}
+{"mode": "dated", "id": "Q007", "given": ["POL-1.7", "CIR-161", "CIR-175", "CIR-042", "CIR-019", "CIR-189"], "text": "{\"value\":\"60 years\",\"source\":\"POL-1.7\"}", "cost": 8.6325e-05}
+{"mode": "dated", "id": "Q008", "given": ["POL-5.3", "CIR-203", "CIR-090", "CIR-161", "POL-1.3", "CIR-070"], "text": "{\"value\":\"750\",\"source\":\"POL-5.3\"}", "cost": 2.544e-05}
+{"mode": "dated", "id": "Q009", "given": ["CIR-098", "POL-2.2", "CIR-019", "CIR-035", "CIR-245", "CIR-189"], "text": "{\"value\":\"70%\",\"source\":\"POL-2.2\"}", "cost": 7.665e-05}
+{"mode": "dated", "id": "Q010", "given": ["CIR-203", "CIR-161", "CIR-224", "CIR-098", "CIR-182", "CIR-112"], "text": "{\"value\": null, \"source\": null}", "cost": 4.6395e-05}
+{"mode": "dated", "id": "Q011", "given": ["POL-1.4", "CIR-224", "CIR-168", "CIR-049", "CIR-019", "CIR-196"], "text": "{\"value\":\"84 months\",\"source\":\"POL-1.4\"}", "cost": 0.00010434}
+{"mode": "dated", "id": "Q012", "given": ["CIR-230", "CIR-070", "CIR-140", "CIR-133", "POL-6.2", "CIR-217"], "text": "{\"value\":\"55%\",\"source\":\"POL-6.2\"}", "cost": 7.8525e-05}
+{"mode": "dated", "id": "Q013", "given": ["POL-3.8", "CIR-237", "CIR-182", "CIR-230", "CIR-090", "CIR-042"], "text": "{\"value\":\"Rs 22 lakh\",\"source\":\"POL-3.8\"}", "cost": 8.985e-05}
+{"mode": "dated", "id": "Q014", "given": ["CIR-105", "POL-4.4", "CIR-112", "CIR-250", "CIR-077", "CIR-084"], "text": "{\"value\":\"36 months\",\"source\":\"POL-4.4\"}", "cost": 8.835e-05}
+{"mode": "dated", "id": "Q015", "given": ["POL-8.3", "CIR-090", "POL-5.3", "CIR-070", "POL-1.3", "CIR-250"], "text": "{\"value\":\"710\",\"source\":\"POL-8.3\"}", "cost": 8.846e-05}
+{"mode": "dated", "id": "Q016", "given": ["POL-1.3", "CIR-007", "CIR-019", "POL-1.5", "POL-1.6", "CIR-090"], "text": "{\"value\":\"670\",\"source\":\"POL-1.3\"}", "cost": 7.9575e-05}
+{"mode": "dated", "id": "Q017", "given": ["CIR-140", "CIR-074", "CIR-214", "CIR-069", "CIR-132", "CIR-227"], "text": "{\"value\":\"65%\",\"source\":\"CIR-140\"}", "cost": 6.1272e-05}
+{"mode": "dated", "id": "Q018", "given": ["CIR-210", "CIR-054", "CIR-062", "POL-7.5", "CIR-119", "CIR-154"], "text": "{\"value\":\"36 months\",\"source\":\"CIR-210\"}", "cost": 8.6295e-05}
+{"mode": "dated", "id": "Q019", "given": ["CIR-126", "POL-5.6", "CIR-061", "POL-2.6", "POL-1.6", "CIR-013"], "text": "{\"value\": \"4%\", \"source\": \"CIR-126\"}", "cost": 3.9285e-05}
+{"mode": "dated", "id": "Q020", "given": ["CIR-027", "CIR-147", "POL-3.8", "CIR-234", "CIR-039", "CIR-011"], "text": "{\"value\":\"55%\",\"source\":\"CIR-147\"}", "cost": 6.0652e-05}
+{"mode": "dated", "id": "Q021", "given": ["CIR-112", "CIR-203", "CIR-133", "POL-1.5", "CIR-084", "POL-8.5"], "text": "{\"value\":\"2%\",\"source\":\"CIR-112\"}", "cost": 6.525e-05}
+{"mode": "dated", "id": "Q022", "given": ["CIR-224", "CIR-203", "CIR-161", "CIR-049", "CIR-098", "CIR-166"], "text": "{\"value\":\"24 months\",\"source\":\"CIR-224\"}", "cost": 8.415e-05}
+{"mode": "dated", "id": "Q023", "given": ["CIR-119", "CIR-055", "CIR-062", "POL-7.5", "CIR-210", "CIR-154"], "text": "{\"value\":\"50%\",\"source\":\"CIR-119\"}", "cost": 9.614e-05}
+{"mode": "dated", "id": "Q024", "given": ["CIR-056", "CIR-063", "CIR-210", "POL-7.5", "CIR-119", "CIR-154"], "text": "{\"value\":\"59 years\",\"source\":\"CIR-056\"}", "cost": 8.37e-05}
+{"mode": "dated", "id": "Q025", "given": ["CIR-238", "CIR-231", "CIR-182", "CIR-196", "POL-3.8", "POL-8.8"], "text": "{\"value\":\"Rs 10 lakh\",\"source\":\"CIR-238\"}", "cost": 9.435e-05}
+{"mode": "dated", "id": "Q026", "given": ["CIR-203", "CIR-160", "POL-5.6", "POL-1.5", "CIR-223", "CIR-097"], "text": "{\"value\":\"1.5%\",\"source\":\"CIR-203\"}", "cost": 9.408e-05}
+{"mode": "dated", "id": "Q027", "given": ["CIR-007", "CIR-017", "CIR-196", "CIR-033", "POL-1.5", "CIR-075"], "text": "{\"value\":\"85%\",\"source\":\"CIR-007\"}", "cost": 3.9285e-05}
+{"mode": "dated", "id": "Q028", "given": ["CIR-203", "CIR-098", "CIR-182", "CIR-224", "POL-5.3", "POL-5.1"], "text": "{\"value\":\"45%\",\"source\":\"CIR-098\"}", "cost": 5.2546e-05}
+{"mode": "dated", "id": "Q029", "given": ["CIR-161", "CIR-188", "CIR-041", "CIR-175", "POL-1.7", "CIR-224"], "text": "{\"value\":\"73 years\",\"source\":\"CIR-161\"}", "cost": 0.000102675}
+{"mode": "dated", "id": "Q030", "given": ["CIR-231", "CIR-196", "CIR-238", "CIR-070", "CIR-182", "CIR-133"], "text": "{\"value\":\"Rs 10 lakh\",\"source\":\"CIR-231\"}", "cost": 9.4275e-05}
+{"mode": "dated", "id": "Q031", "given": ["CIR-070", "CIR-248", "POL-5.3", "POL-8.3", "POL-1.3", "CIR-088"], "text": "{\"value\": \"650\", \"source\": \"CIR-070\"}", "cost": 1.8e-05}
+{"mode": "dated", "id": "Q032", "given": ["CIR-014", "CIR-028", "CIR-042", "CIR-203", "CIR-090", "CIR-236"], "text": "{\"value\":\"5%\",\"source\":\"CIR-014\"}", "cost": 6.1222e-05}
+{"mode": "dated", "id": "Q033", "given": ["POL-3.6", "POL-5.6", "POL-2.6", "CIR-120", "CIR-080", "POL-1.6"], "text": "{\"value\":\"3.5%\",\"source\":\"POL-3.6\"}", "cost": 5.3116e-05}
+{"mode": "dated", "id": "Q034", "given": ["POL-3.3", "POL-3.7", "CIR-023", "POL-3.6", "CIR-143", "POL-5.3"], "text": "{\"value\":\"720\",\"source\":\"POL-3.3\"}", "cost": 7.965e-05}
+{"mode": "dated", "id": "Q035", "given": ["POL-5.4", "POL-2.4", "POL-8.4", "POL-7.4", "POL-5.7", "POL-5.5"], "text": "{\"value\":\"156 months\",\"source\":\"POL-5.4\"}", "cost": 0.000111284}
+{"mode": "dated", "id": "Q036", "given": ["POL-2.7", "POL-2.4", "POL-2.1", "POL-5.7", "POL-4.7", "CIR-120"], "text": "{\"value\":\"67 years\",\"source\":\"POL-2.7\"}", "cost": 6.2e-05}
+{"mode": "dated", "id": "Q037", "given": ["POL-3.7", "POL-2.7", "POL-5.7", "POL-8.7", "POL-3.1", "CIR-142"], "text": "{\"value\":\"63 years\",\"source\":\"POL-3.7\"}", "cost": 8.451e-05}
+{"mode": "dated", "id": "Q038", "given": ["POL-7.5", "POL-7.6", "POL-7.4", "CIR-148", "POL-7.7", "POL-7.2"], "text": "{\"value\":\"3.5%\",\"source\":\"POL-7.6\"}", "cost": 8.316e-05}
+{"mode": "dated", "id": "Q039", "given": ["POL-7.7", "CIR-204", "CIR-149", "CIR-113", "POL-7.6", "CIR-183"], "text": "{\"value\":\"69 years\",\"source\":\"POL-7.7\"}", "cost": 0.00011348}
+{"mode": "dated", "id": "Q040", "given": ["POL-7.7", "POL-7.1", "POL-7.2", "POL-7.6", "POL-7.5", "POL-7.4"], "text": "{\"value\":\"70%\",\"source\":\"POL-7.1\"}", "cost": 4.89e-05}
+{"mode": "dated", "id": "Q041", "given": ["POL-5.2", "POL-5.7", "CIR-141", "CIR-197", "POL-5.4", "POL-8.2"], "text": "{\"value\":\"60%\",\"source\":\"POL-5.2\"}", "cost": 7.749e-05}
+{"mode": "dated", "id": "Q042", "given": ["POL-4.5", "POL-4.3", "POL-4.6", "POL-4.1", "POL-4.7", "POL-4.2"], "text": "{\"value\":\"1% of the outstanding principal\",\"source\":\"POL-4.6\"}", "cost": 7.71e-05}
+{"mode": "dated", "id": "Q043", "given": ["POL-7.4", "POL-7.7", "POL-7.5", "POL-7.6", "POL-7.2", "POL-7.1"], "text": "{\"value\":\"132 months\",\"source\":\"POL-7.4\"}", "cost": 6.7575e-05}
+{"mode": "dated", "id": "Q044", "given": ["POL-4.5", "POL-4.6", "POL-4.7", "POL-4.3", "POL-4.1", "POL-5.5"], "text": "{\"value\":\"2.75%\",\"source\":\"POL-4.5\"}", "cost": 8.722e-05}
+{"mode": "dated", "id": "Q045", "given": ["POL-4.3", "CIR-066", "POL-5.3", "POL-3.3", "POL-8.3", "POL-1.3"], "text": "{\"value\":\"700\",\"source\":\"POL-4.3\"}", "cost": 7.839e-05}
+{"mode": "dated", "id": "Q046", "given": ["POL-5.7", "POL-5.4", "POL-3.7", "POL-5.2", "POL-5.5", "POL-2.7"], "text": "{\"value\":\"72 years\",\"source\":\"POL-5.7\"}", "cost": 8.654e-05}
+{"mode": "dated", "id": "Q047", "given": ["POL-4.1", "POL-4.7", "POL-4.5", "POL-4.3", "CIR-078", "CIR-134"], "text": "{\"value\":\"60%\",\"source\":\"POL-4.1\"}", "cost": 6.906e-05}
+{"mode": "dated", "id": "Q048", "given": ["POL-1.8", "POL-5.8", "POL-2.8", "POL-6.8", "POL-1.1", "POL-1.2"], "text": "{\"value\":\"Rs 38 lakh\",\"source\":\"POL-1.8\"}", "cost": 4.7652e-05}
+{"mode": "dated", "id": "Q049", "given": ["POL-8.4", "CIR-170", "CIR-219", "CIR-044", "CIR-205", "CIR-122"], "text": "{\"value\":\"156 months\",\"source\":\"POL-8.4\"}", "cost": 0.000113075}
+{"mode": "dated", "id": "Q050", "given": ["POL-5.8", "POL-2.8", "POL-1.8", "POL-5.5", "POL-6.8", "POL-8.8"], "text": "{\"value\":\"Rs 6 lakh\",\"source\":\"POL-5.8\"}", "cost": 9e-05}
+{"mode": "dated", "id": "Q051", "given": ["POL-3.3", "POL-5.3", "CIR-067", "POL-8.3", "POL-4.3", "POL-1.3"], "text": "{\"value\": \"720\", \"source\": \"POL-3.3\"}", "cost": 6.11575e-05}
+{"mode": "dated", "id": "Q052", "given": ["POL-1.1", "POL-1.6", "POL-1.2", "POL-3.1", "POL-1.5", "POL-1.8"], "text": "{\"value\":\"75%\",\"source\":\"POL-1.1\"}", "cost": 5.91e-05}
+{"mode": "dated", "id": "Q053", "given": ["POL-6.5", "CIR-197", "CIR-106", "POL-8.5", "POL-1.5", "POL-7.5"], "text": "{\"value\":\"3%\",\"source\":\"POL-6.5\"}", "cost": 5.898e-05}
+{"mode": "dated", "id": "Q054", "given": ["POL-4.3", "CIR-100", "CIR-110", "CIR-082", "CIR-073", "CIR-067"], "text": "{\"value\":\"700\",\"source\":\"POL-4.3\"}", "cost": 9.945e-05}
+{"mode": "dated", "id": "Q055", "given": ["POL-1.8", "CIR-176", "POL-2.8", "POL-8.8", "POL-6.8", "POL-3.8"], "text": "{\"value\":\"Rs 38 lakh\",\"source\":\"POL-1.8\"}", "cost": 4.8962e-05}
+{"mode": "dated", "id": "Q056", "given": ["CIR-204", "CIR-148", "POL-7.2", "POL-7.5", "POL-7.6", "POL-7.7"], "text": "{\"value\": \"70%\", \"source\": \"POL-7.2\"}", "cost": 5.4222e-05}
+{"mode": "dated", "id": "Q057", "given": ["POL-1.2", "CIR-005", "CIR-193", "POL-1.5", "POL-1.6", "CIR-240"], "text": "{\"value\":\"55%\",\"source\":\"POL-1.2\"}", "cost": 5.628315e-05}
+{"mode": "dated", "id": "Q058", "given": ["POL-2.4", "CIR-218", "POL-2.7", "POL-8.4", "POL-7.4", "POL-2.1"], "text": "{\"value\":\"144 months\",\"source\":\"POL-2.4\"}", "cost": 4.7642e-05}
+{"mode": "dated", "id": "Q059", "given": ["POL-4.5", "CIR-078", "POL-5.5", "POL-6.5", "POL-8.5", "POL-1.5"], "text": "{\"value\":\"2.75%\",\"source\":\"POL-4.5\"}", "cost": 4.068e-05}
+{"mode": "dated", "id": "Q060", "given": ["POL-2.7", "CIR-043", "POL-2.1", "CIR-155", "POL-3.7", "CIR-218"], "text": "{\"value\":\"67 years\",\"source\":\"POL-2.7\"}", "cost": 7.395e-05}
+{"mode": "dated", "id": "Q061", "given": ["POL-6.3", "POL-4.3", "POL-5.3", "POL-8.3", "POL-3.3", "POL-1.3"], "text": "{\"value\":\"710\",\"source\":\"POL-6.3\"}", "cost": 5.7525e-05}
+{"mode": "dated", "id": "Q062", "given": ["POL-8.7", "POL-8.4", "CIR-120", "POL-8.2", "CIR-155", "POL-8.5"], "text": "{\"value\":\"61 years\",\"source\":\"POL-8.7\"}", "cost": 8.4375e-05}
+{"mode": "dated", "id": "Q063", "given": ["POL-7.7", "CIR-205", "CIR-150", "CIR-114", "CIR-057", "POL-7.5"], "text": "{\"value\":\"69 years\",\"source\":\"POL-7.7\"}", "cost": 7.53e-05}
+{"mode": "dated", "id": "Q064", "given": ["POL-4.7", "CIR-108", "CIR-071", "CIR-081", "POL-4.3", "POL-4.4"], "text": "{\"value\":\"75 years\",\"source\":\"POL-4.7\"}", "cost": 5.9722e-05}
+{"mode": "dated", "id": "Q065", "given": ["CIR-090", "POL-5.3", "CIR-070", "POL-8.3", "CIR-250", "POL-1.3"], "text": "{\"value\": null, \"source\": null}", "cost": 3.177e-05}
+{"mode": "dated", "id": "Q066", "given": ["CIR-014", "CIR-042", "CIR-203", "CIR-090", "CIR-028", "CIR-126"], "text": "{\"value\": null, \"source\": null}", "cost": 8.103e-05}
+{"mode": "dated", "id": "Q067", "given": ["CIR-203", "POL-1.5", "POL-8.5", "CIR-133", "POL-7.5", "CIR-112"], "text": "{\"value\": null, \"source\": null}", "cost": 3.213e-05}
+{"mode": "dated", "id": "Q068", "given": ["CIR-230", "CIR-250", "CIR-112", "CIR-182", "CIR-237", "CIR-105"], "text": "{\"value\": null, \"source\": null}", "cost": 6.1302e-05}
+{"mode": "dated", "id": "Q069", "given": ["POL-8.3", "POL-5.3", "POL-1.3", "CIR-090", "CIR-070", "CIR-056"], "text": "{\"value\": null, \"source\": null}", "cost": 0.00013725}
+{"mode": "dated", "id": "Q070", "given": ["CIR-182", "CIR-237", "CIR-210", "POL-7.5", "CIR-196", "CIR-056"], "text": "{\"value\": null, \"source\": null}", "cost": 7.515e-05}
+{"mode": "dated", "id": "Q071", "given": ["CIR-042", "CIR-049", "CIR-224", "CIR-090", "CIR-168", "CIR-028"], "text": "{\"value\": null, \"source\": null}", "cost": 0.00010416}
+{"mode": "dated", "id": "Q072", "given": ["CIR-126", "CIR-168", "CIR-175", "CIR-042", "CIR-245", "POL-8.5"], "text": "{\"value\": null, \"source\": null}", "cost": 7.9625e-05}
+{"mode": "dated", "id": "Q073", "given": ["CIR-217", "CIR-224", "CIR-230", "CIR-049", "CIR-168", "CIR-140"], "text": "{\"value\": null, \"source\": null}", "cost": 9.484e-05}
+{"mode": "dated", "id": "Q074", "given": ["CIR-133", "CIR-140", "CIR-070", "CIR-230", "CIR-217", "CIR-112"], "text": "{\"value\": null, \"source\": null}", "cost": 6.87e-05}
