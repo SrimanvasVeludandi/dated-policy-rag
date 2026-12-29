@@ -33,6 +33,31 @@ Full tables: [results.md](results.md). Every model reply: [`runs/`](runs).
 3. `answer.py` asks the model for a figure and the id of the clause it used, or null.
 4. The answer is refused if the cited clause was not supplied or does not contain the figure.
 
+## Vector databases
+
+The project keeps its vectors in memory, and at this size that is enough. To see what a database changes, the same vectors were also put in **pgvector** (an add-on for PostgreSQL) and **Qdrant** (a database made only for vectors).
+
+| Vectors kept in | Right clause found | Right clause found, with a date filter | Typical search time |
+|---|---:|---:|---:|
+| Memory | 77% | 100% | 0.2 ms |
+| pgvector | 77% | 100% | 2 ms |
+| Qdrant | 77% | 100% | 6 ms |
+
+The policy with seven revisions, 316 clause versions, 64 answerable questions, vector search only, databases on the same laptop.
+
+- **The database did not change the answers.** All three returned the same six clauses for every question.
+- **The date filter did.** Each version is stored with the dates it was in force, so the database skips old, future and draft text before it ranks. This is simpler than the "dated" search above, which found 97%.
+- **The times are not a speed contest.** They are mostly the cost of asking another program. Databases pay off with far more text, frequent changes or many users.
+- I would pick pgvector if the company already runs PostgreSQL, and Qdrant if vector search is the main workload.
+- Exact search only. Approximate indexes, which large collections need, were not tested. Neither was the full question-to-answer pipeline with the date filter.
+
+```sh
+uv pip install -r pyproject.toml --extra dev --extra databases
+docker compose up -d --wait
+python -m policyrag.compare_stores
+docker compose down
+```
+
 ## Limits
 
 - The policy is synthetic, and its circulars are tidy: each names one clause and one effective date in a fixed form. Real circulars need a more forgiving parser, and that is where I would expect this to break first.

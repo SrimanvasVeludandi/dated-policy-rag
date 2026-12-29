@@ -1,0 +1,12 @@
+# Two vector databases for local comparison. Reachable from this PC only. Nothing is kept: remove the containers and the data is gone.
+services:
+  pgvector:
+    image: pgvector/pgvector:pg17
+    environment: {POSTGRES_PASSWORD: local-only}
+    ports: ["127.0.0.1:5433:5432"]
+    tmpfs: [/var/lib/postgresql/data]
+    healthcheck: {test: [CMD, pg_isready, -h, 127.0.0.1, -U, postgres], interval: 2s, retries: 30}
+  qdrant:
+    image: qdrant/qdrant:v1.21.0
+    ports: ["127.0.0.1:6333:6333"]
+    tmpfs: [/qdrant/storage]

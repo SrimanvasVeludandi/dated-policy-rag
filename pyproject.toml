@@ -6,6 +6,7 @@ dependencies = ["rank-bm25", "fastembed", "numpy"]
 
 [project.optional-dependencies]
 dev = ["pytest"]
+databases = ["psycopg[binary]", "qdrant-client"]
 
 [tool.setuptools]
 packages = ["policyrag"]
